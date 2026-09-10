@@ -1,0 +1,21 @@
+# Xcode & macOS temporary files
+.DS_Store
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+.build/
+
+# XcodeGen project files
+project.yml.user
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# LARGE MODEL WEIGHTS (Excluding GGUF and compiled CoreML models)
+*.gguf
+*.bin
+*.mlmodelc/
+*.mlpackage/
+CoreMLModels/
