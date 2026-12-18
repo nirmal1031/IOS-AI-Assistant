@@ -53,23 +53,12 @@ Hybrid offline AI Assistant running **Qwen2.5-3B** (`llama.cpp` via `LLM.swift`)
 
 1. **Unsigned Simulator Test Build** (Match CI)
    ```bash 
-   xcodebuild build-for-testing \
-  -project OfflineAIAssistant.xcodeproj \
-  -scheme OfflineAIAssistant \
-  -destination 'generic/platform=iOS Simulator' \
-  CODE_SIGN_IDENTITY="" \
-  CODE_SIGNING_REQUIRED=NO \
-  CODE_SIGNING_ALLOWED=NO
+   xcodebuild build-for-testing \-project OfflineAIAssistant.xcodeproj \-scheme OfflineAIAssistant \-destination 'generic/platform=iOS Simulator' \CODE_SIGN_IDENTITY="" \CODE_SIGNING_REQUIRED=NO \CODE_SIGNING_ALLOWED=NO
+
 
 2. **Running Unit Tests on a Simulator**
 
    ```bash
-   xcodebuild test \
-  -project OfflineAIAssistant.xcodeproj \
-  -scheme OfflineAIAssistant \
-  -destination 'platform=iOS Simulator,name=iPhone 16,OS=latest' \
-  CODE_SIGN_IDENTITY="" \
-  CODE_SIGNING_REQUIRED=NO \
-  CODE_SIGNING_ALLOWED=NO
+   xcodebuild test \-project OfflineAIAssistant.xcodeproj \-scheme OfflineAIAssistant \-destination 'platform=iOS Simulator,name=iPhone 17,OS=latest' \CODE_SIGN_IDENTITY="" \CODE_SIGNING_REQUIRED=NO \CODE_SIGNING_ALLOWED=NO
 
 
