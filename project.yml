@@ -20,8 +20,11 @@ targets:
     sources:
       - path: Sources
       - path: CoreMLModels
-        resources:
-          - "*.gguf"
+        optional: true
+    resources:
+      - path: CoreMLModels
+        patterns: "*.gguf"
+        optional: true
     dependencies:
       - package: LLM
       - package: StableDiffusion
