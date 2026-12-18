@@ -1,6 +1,6 @@
 {
     "sweetpad.build.destination": {
-        "id": "iossimulator-5EEE241C-DB54-479E-8722-D657D98782EB",
-        "type": "iOSSimulator"
+        "id": "generic-ios",
+        "type": "generic"
     }
 }

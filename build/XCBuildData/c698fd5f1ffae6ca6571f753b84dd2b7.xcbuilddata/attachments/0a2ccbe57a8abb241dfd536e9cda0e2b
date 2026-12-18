@@ -1,0 +1,136 @@
+{
+  "" : {
+    "const-values" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusion-primary.swiftconstvalues",
+    "dependencies" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusion-primary.d",
+    "diagnostics" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusion-primary.dia",
+    "emit-module-dependencies" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusion-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusion-primary-emit-module.dia",
+    "pch" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusion-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusion-primary.swiftdeps"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/CGImage+vImage.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/CGImage+vImage.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/CGImage+vImage.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/CGImage+vImage.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/ControlNet.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/ControlNet.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/ControlNet.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/ControlNet.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/DPMSolverMultistepScheduler.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/DPMSolverMultistepScheduler.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/DPMSolverMultistepScheduler.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/DPMSolverMultistepScheduler.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/Decoder.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Decoder.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Decoder.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Decoder.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/Encoder.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Encoder.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Encoder.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Encoder.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/ManagedMLModel.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/ManagedMLModel.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/ManagedMLModel.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/ManagedMLModel.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/MultilingualTextEncoder.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/MultilingualTextEncoder.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/MultilingualTextEncoder.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/MultilingualTextEncoder.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/NumPyRandomSource.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/NumPyRandomSource.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/NumPyRandomSource.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/NumPyRandomSource.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/NvRandomSource.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/NvRandomSource.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/NvRandomSource.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/NvRandomSource.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/RandomSource.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/RandomSource.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/RandomSource.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/RandomSource.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/ResourceManaging.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/ResourceManaging.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/ResourceManaging.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/ResourceManaging.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/SafetyChecker.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/SafetyChecker.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/SafetyChecker.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/SafetyChecker.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/SampleTimer.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/SampleTimer.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/SampleTimer.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/SampleTimer.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/Scheduler.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Scheduler.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Scheduler.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Scheduler.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/StableDiffusionPipeline+Resources.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionPipeline+Resources.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionPipeline+Resources.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionPipeline+Resources.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/StableDiffusionPipeline.Configuration.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionPipeline.Configuration.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionPipeline.Configuration.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionPipeline.Configuration.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/StableDiffusionPipeline.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionPipeline.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionPipeline.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionPipeline.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/StableDiffusionXL+Resources.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionXL+Resources.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionXL+Resources.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionXL+Resources.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/StableDiffusionXLPipeline.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionXLPipeline.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionXLPipeline.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/StableDiffusionXLPipeline.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/TextEncoder.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/TextEncoder.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/TextEncoder.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/TextEncoder.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/TextEncoderXL.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/TextEncoderXL.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/TextEncoderXL.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/TextEncoderXL.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/TorchRandomSource.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/TorchRandomSource.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/TorchRandomSource.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/TorchRandomSource.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/pipeline/Unet.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Unet.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Unet.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/Unet.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/tokenizer/BPETokenizer+Reading.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/BPETokenizer+Reading.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/BPETokenizer+Reading.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/BPETokenizer+Reading.o"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/swift/StableDiffusion/tokenizer/BPETokenizer.swift" : {
+    "index-unit-output-path" : "/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/BPETokenizer.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/BPETokenizer.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/ml-stable-diffusion/build/stable-diffusion.build/Release-iphoneos/StableDiffusion-t.build/Objects-normal/arm64/BPETokenizer.o"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "" : {
+    "const-values" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/LLM.swift/build/LLM.build/Release-iphoneos/LLM-t.build/Objects-normal/arm64/LLM-primary.swiftconstvalues",
+    "dependencies" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/LLM.swift/build/LLM.build/Release-iphoneos/LLM-t.build/Objects-normal/arm64/LLM-primary.d",
+    "diagnostics" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/LLM.swift/build/LLM.build/Release-iphoneos/LLM-t.build/Objects-normal/arm64/LLM-primary.dia",
+    "emit-module-dependencies" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/LLM.swift/build/LLM.build/Release-iphoneos/LLM-t.build/Objects-normal/arm64/LLM-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/LLM.swift/build/LLM.build/Release-iphoneos/LLM-t.build/Objects-normal/arm64/LLM-primary-emit-module.dia",
+    "pch" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/LLM.swift/build/LLM.build/Release-iphoneos/LLM-t.build/Objects-normal/arm64/LLM-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/LLM.swift/build/LLM.build/Release-iphoneos/LLM-t.build/Objects-normal/arm64/LLM-primary.swiftdeps"
+  },
+  "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/LLM.swift/Sources/LLM/LLM.swift" : {
+    "index-unit-output-path" : "/LLM.build/Release-iphoneos/LLM-t.build/Objects-normal/arm64/LLM.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/LLM.swift/build/LLM.build/Release-iphoneos/LLM-t.build/Objects-normal/arm64/LLM.bc",
+    "object" : "/Users/nirmalraveendran/Library/Developer/Xcode/DerivedData/OfflineAIAssistant-gjvzqmiglrwqjnfiuzczcyrwjihd/SourcePackages/checkouts/LLM.swift/build/LLM.build/Release-iphoneos/LLM-t.build/Objects-normal/arm64/LLM.o"
+  }
+}

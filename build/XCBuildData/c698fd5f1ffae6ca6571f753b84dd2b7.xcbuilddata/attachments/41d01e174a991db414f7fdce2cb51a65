@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/OfflineAIAssistant-primary.dia",
+    "emit-module-dependencies" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/OfflineAIAssistant-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/OfflineAIAssistant-primary-emit-module.dia",
+    "pch" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/OfflineAIAssistant-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/OfflineAIAssistant-primary.swiftdeps"
+  },
+  "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/Sources/App.swift" : {
+    "const-values" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/App.swiftconstvalues",
+    "dependencies" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/App.d",
+    "diagnostics" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/App.dia",
+    "index-unit-output-path" : "/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/App.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/App.bc",
+    "object" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/App.o",
+    "swift-dependencies" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/App.swiftdeps",
+    "swiftmodule" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/App~partial.swiftmodule"
+  },
+  "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/Sources/ContentView.swift" : {
+    "const-values" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/Sources/ImageGenerator.swift" : {
+    "const-values" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ImageGenerator.swiftconstvalues",
+    "dependencies" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ImageGenerator.d",
+    "diagnostics" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ImageGenerator.dia",
+    "index-unit-output-path" : "/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ImageGenerator.o",
+    "llvm-bc" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ImageGenerator.bc",
+    "object" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ImageGenerator.o",
+    "swift-dependencies" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ImageGenerator.swiftdeps",
+    "swiftmodule" : "/Users/nirmalraveendran/Projects/IOS-AI-Assistant/build/OfflineAIAssistant.build/Debug-iphoneos/OfflineAIAssistant.build/Objects-normal/arm64/ImageGenerator~partial.swiftmodule"
+  }
+}

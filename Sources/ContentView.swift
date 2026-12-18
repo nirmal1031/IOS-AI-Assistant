@@ -133,7 +133,7 @@ struct ContentView: View {
 
 
 
-    private func isImagePrompt(_ lower: String) -> Bool {
+    internal func isImagePrompt(_ lower: String) -> Bool {
         let prefixes = [
             "/image", "generate an image", "create an image", "draw an image",
             "make an image", "generate a picture", "create a picture",
@@ -142,7 +142,7 @@ struct ContentView: View {
         return prefixes.contains { lower.hasPrefix($0) }
     }
 
-    private func extractCleanImagePrompt(from rawText: String, lower: String) -> String {
+    internal func extractCleanImagePrompt(from rawText: String, lower: String) -> String {
         let prefixes = [
             "/image": 6, "generate an image": 16, "create an image": 15,
             "draw an image": 13, "make an image": 13, "generate a picture": 19,

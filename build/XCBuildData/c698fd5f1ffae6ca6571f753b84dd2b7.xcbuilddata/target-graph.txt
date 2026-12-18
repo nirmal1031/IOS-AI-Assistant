@@ -1,0 +1,10 @@
+Target dependency graph (5 targets)
+Target 'OfflineAIAssistant' in project 'OfflineAIAssistant'
+➜ Explicit dependency on target 'LLM-product' in project 'LLM'
+➜ Explicit dependency on target 'StableDiffusion-product' in project 'stable-diffusion'
+Target 'StableDiffusion-product' in project 'stable-diffusion'
+➜ Explicit dependency on target 'StableDiffusion' in project 'stable-diffusion'
+Target 'StableDiffusion' in project 'stable-diffusion' (no dependencies)
+Target 'LLM-product' in project 'LLM'
+➜ Explicit dependency on target 'LLM' in project 'LLM'
+Target 'LLM' in project 'LLM' (no dependencies)

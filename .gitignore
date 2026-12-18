@@ -19,3 +19,5 @@ project.yml.user
 *.mlmodelc/
 *.mlpackage/
 CoreMLModels/
+
+.fake

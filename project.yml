@@ -1,8 +1,9 @@
 name: OfflineAIAssistant
 options:
   bundleIdPrefix: com.nirmalraveendran
+  deploymentTarget:
+    iOS: "27.0"
 
-# 1. Register the LLM.swift SPM package repository
 packages:
   LLM:
     url: https://github.com/eastriverlee/LLM.swift
@@ -15,18 +16,37 @@ targets:
   OfflineAIAssistant:
     type: application
     platform: iOS
-    deploymentTarget: "17.0"
+    deploymentTarget: "27.0"
     sources:
       - path: Sources
       - path: CoreMLModels
-        resources: 
+        resources:
           - "*.gguf"
-          
-     
-    # 2. Link the package to your app target
     dependencies:
       - package: LLM
       - package: StableDiffusion
     settings:
       GENERATE_INFOPLIST_FILE: YES
       PRODUCT_BUNDLE_IDENTIFIER: com.nirmalraveendran.OfflineAIAssistant
+
+  OfflineAIAssistantTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "27.0"
+    sources:
+      - path: Tests/OfflineAIAssistantTests
+    dependencies:
+      - target: OfflineAIAssistant
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
+      PRODUCT_BUNDLE_IDENTIFIER: com.nirmalraveendran.OfflineAIAssistantTests
+
+schemes:
+  OfflineAIAssistant:
+    build:
+      targets:
+        OfflineAIAssistant: all
+        OfflineAIAssistantTests: [test]
+    test:
+      targets:
+        - OfflineAIAssistantTests

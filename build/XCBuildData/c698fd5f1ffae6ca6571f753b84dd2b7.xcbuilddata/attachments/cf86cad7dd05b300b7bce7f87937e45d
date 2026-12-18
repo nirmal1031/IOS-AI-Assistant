@@ -1,0 +1,4 @@
+module StableDiffusion {
+header "StableDiffusion-Swift.h"
+export *
+}
